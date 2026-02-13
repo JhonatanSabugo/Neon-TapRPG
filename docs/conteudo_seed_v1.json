@@ -1,0 +1,61 @@
+{
+  "conteudo_versao": "v1",
+  "classes": [
+    {
+      "id": "netrunner",
+      "nome": "Netrunner",
+      "atributos": {
+        "vida": 75,
+        "ataque": 11
+      }
+    },
+    {
+      "id": "solo",
+      "nome": "Solo",
+      "atributos": {
+        "vida": 95,
+        "ataque": 10
+      }
+    },
+    {
+      "id": "techie",
+      "nome": "Techie",
+      "atributos": {
+        "vida": 85,
+        "ataque": 9
+      }
+    }
+  ],
+  "habilidades": [
+    {
+      "id": "net_estouro",
+      "classe": "netrunner",
+      "cooldown": 2
+    },
+    {
+      "id": "net_pulso",
+      "classe": "netrunner",
+      "cooldown": 3
+    },
+    {
+      "id": "solo_corte",
+      "classe": "solo",
+      "cooldown": 2
+    },
+    {
+      "id": "solo_guarda",
+      "classe": "solo",
+      "cooldown": 3
+    },
+    {
+      "id": "tec_drone",
+      "classe": "techie",
+      "cooldown": 2
+    },
+    {
+      "id": "tec_emp",
+      "classe": "techie",
+      "cooldown": 4
+    }
+  ]
+}
