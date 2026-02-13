@@ -1,0 +1,9 @@
+[project]
+name = "neon-taprpg"
+version = "0.1.0"
+description = "MVP de bot Telegram para Neon TapRPG"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-q"
